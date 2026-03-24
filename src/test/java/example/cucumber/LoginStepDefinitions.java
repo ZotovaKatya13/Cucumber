@@ -8,7 +8,6 @@ import io.cucumber.java.en.When;
 import static com.codeborne.selenide.Selectors.byName;
 import static com.codeborne.selenide.Selenide.*;
 
-//@RunWith(Cucumber.class)
 public class LoginStepDefinitions {
     public SelenideElement userNameField = $(byName("username"));
     public SelenideElement passwordField = $(byName("password"));
